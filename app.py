@@ -7,7 +7,7 @@ import os
 from dotenv import load_dotenv
 
 load_dotenv()
-os.environ["OPEN_API_KEY"] = os.getenv("OPEN_API_KEY") or "YOUR_OPENAI_API_KEY_HERE"
+os.environ["OPEN_API_KEY"] = os.getenv("OPEN_API_KEY")
 os.environ["LANGCHAIN_TRACING_V2"] = "true"
 os.environ["LANGCHAIN_API_KEY"] = os.getenv('LANGCHAIN_API_KEY')
 
